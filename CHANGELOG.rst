@@ -1,7 +1,7 @@
 Changelog
 =========
 
-1.3.2 (2026-12-21)
+1.3.1 (2026-12-21)
 ------------------
 
 Fixed
@@ -10,7 +10,7 @@ Fixed
   assignment (`df = df.reset_index(drop=True)`) to avoid pandas 3.1
   deprecation warnings (PDEP-8).
 
-1.3.1 (2026-11-23)
+1.3.0 (2026-11-23)
 ------------------
 
 Fixed
