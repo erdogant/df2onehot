@@ -137,7 +137,7 @@ def df2onehot(df,
 
     # Reset index
     df = df.copy()
-    df.reset_index(drop=True, inplace=True)
+    df = df.reset_index(drop=True)
     # Determine Dtypes
     df, dtypes = set_dtypes(df, args['dtypes'], deep_extract=args['deep_extract'], perc_min_num=args['perc_min_num'])
     # If any column is a list, also expand the list!
